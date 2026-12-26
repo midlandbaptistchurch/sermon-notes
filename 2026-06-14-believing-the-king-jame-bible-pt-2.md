@@ -1,5 +1,5 @@
 ---
-title: "Believing The King Jame Bible Pt 2"
+title: "Believing The King James Bible Pt 2"
 date: 2026-06-14
 speaker: Hugh Taylor
 series: Believing The King James Bible

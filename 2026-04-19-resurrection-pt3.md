@@ -1,5 +1,5 @@
 ---
-title: "SS - Resurrection Pt3"
+title: "Resurrection Pt3"
 date: 2026-04-19
 speaker: Bill Baughman
 series: SS - Resurrection

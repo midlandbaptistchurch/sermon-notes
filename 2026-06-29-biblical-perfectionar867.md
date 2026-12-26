@@ -1,5 +1,5 @@
 ---
-title: "Biblical Perfectionar867"
+title: "Guidelines for Grace - Biblical Perfection"
 date: 2026-06-29
 speaker: Assoc Pastor Mark Simpson
 series: Guidelines for Grace
