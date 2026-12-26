@@ -95,7 +95,7 @@ No single primary passage was read in the transcribed portion. The message is to
 - So make it important to you.
 - He began to mention a lesson taught to young married couples about their differing needs.
 
-*The transcript ends mid-sentence here, so the remaining steps are not included.*
+*The recording ends here, before the remaining steps.*
 
 ## Cross-References
 - Ephesians 4:16 (phrase used, reference not cited): the body of Christ "fitly joined together."
