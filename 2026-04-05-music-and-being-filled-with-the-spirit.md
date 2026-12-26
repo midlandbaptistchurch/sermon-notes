@@ -1,6 +1,6 @@
 ---
 title: "Music and Being Filled with the Spirit"
-date: 2026-06-15
+date: 2026-04-05
 speaker: Mark Simpson
 series: Ephesians Study
 scripture: Ephesians 5:18-19

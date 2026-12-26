@@ -1,6 +1,6 @@
 ---
 title: "Making Melody in Your Hearts to the Lord"
-date: 2026-06-15
+date: 2026-05-10
 speaker: Mark Simpson
 series: null
 scripture: Ephesians 5:18-19

@@ -1,6 +1,6 @@
 ---
 title: "Drunk vs Filled"
-date: 2026-06-15
+date: 2026-03-29
 speaker: Mark Simpson
 scripture: Ephesians 5:18
 tags: [holy-spirit, spiritual-growth, biblical-authority, yielding-to-god]

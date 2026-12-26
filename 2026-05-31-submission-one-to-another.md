@@ -1,6 +1,6 @@
 ---
 title: "Submission One to Another"
-date: 2026-06-15
+date: 2026-05-31
 speaker: Mark Simpson
 series: Ephesians Study
 scripture: Ephesians 5:21

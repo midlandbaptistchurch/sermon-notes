@@ -1,6 +1,6 @@
 ---
 title: "Spiritual Music"
-date: 2026-06-15
+date: 2026-05-03
 speaker: Mark Simpson
 series: null
 scripture: Ephesians 5:19
